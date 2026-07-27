@@ -70,23 +70,6 @@ Computer Science graduate and Full Stack Developer building scalable application
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=UdayTeja21&show_icons=true&theme=radical&hide_border=true"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UdayTeja21&layout=compact&theme=radical&hide_border=true"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=UdayTeja21&theme=radical&hide_border=true"/>
-</p>
-
----
-
 # 📈 Contribution Graph
 
 <p align="center">
@@ -99,14 +82,6 @@ Computer Science graduate and Full Stack Developer building scalable application
 
 <p align="center">
 <img src="https://leetcard.jacoblin.cool/Udayteja314?theme=dark&font=Baloo&ext=contest"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/UdayTeja21/UdayTeja21/output/github-contribution-grid-snake.svg"/>
 </p>
 
 ---
@@ -135,12 +110,14 @@ Enterprise Healthcare Workflow Management System built using React, Spring Boot,
 
 # 📜 Certifications
 
-- Google Cloud Digital Transformation
-- IBM Python for Data Science
-- Infosys Springboard RPA
-- NPTEL Cloud Computing
-- Pearson Java Certification
-
+- Oracle Cloud AI Foundations Associate – Oracle University
+- React Basics – Meta & Coursera
+- Developing Back-End Apps with Node.js and Express – IBM & Coursera
+- Developing Front-End Apps with React – IBM & Coursera
+- Introduction to Large Language Models – Google Cloud & Coursera
+- Microsoft Azure SQL – Microsoft & Coursera
+- NPTEL Cloud Computing – IIT/NPTEL
+- Google Cloud Digital Transformation – Google Cloud
 ---
 
 # 💼 Open To Opportunities
