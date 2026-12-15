@@ -213,23 +213,21 @@ An enterprise application combining project planning, task tracking, attendance 
 </div>
 
 ---
-
 ## 🧩 Coding Profiles & Problem Solving
 
 <div align="center">
 
 ### 200+ Problems Solved
 
-<img src="https://quickchart.io/chart?width=450&height=280&backgroundColor=transparent&c={type:'doughnut',data:{labels:['200%2B%20Problems%20Solved'],datasets:[{data:[100],backgroundColor:['%2336BCF7'],borderWidth:0}]},options:{cutoutPercentage:68,legend:{display:true,position:'bottom',labels:{fontColor:'white'}},title:{display:true,text:'200%2B%20Coding%20Problems',fontColor:'white'}}}" width="420" alt="200+ coding problems solved chart" />
+<img src="https://quickchart.io/chart?width=500&height=320&backgroundColor=%230D1117&version=2&c={type:'doughnut',data:{labels:['LeetCode','GeeksforGeeks'],datasets:[{data:[100,100],backgroundColor:['%23FFA116','%232F8D46'],borderColor:'%230D1117',borderWidth:5}]},options:{cutoutPercentage:72,legend:{position:'bottom',labels:{fontColor:'white',fontSize:15,padding:22}},title:{display:true,text:'Problem Solving Journey',fontColor:'white',fontSize:19},tooltips:{enabled:true}}}" width="500" alt="Coding profile doughnut chart showing 200+ problems solved" />
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/)
+**Consistent Practice · Problem Solving · Continuous Learning**
 
-**200+ coding problems solved across LeetCode and GeeksforGeeks.**
+[![LeetCode](https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
+
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Visit_Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](YOUR_GFG_URL)
 
 </div>
-
 ---
 
 ## 🏆 Achievements
