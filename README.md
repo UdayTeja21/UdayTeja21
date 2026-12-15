@@ -3,16 +3,16 @@
 
 # Hey, I'm Uday Teja 👋
 
-### Full Stack Developer · MERN · Java & Spring Boot · AI Applications · Cloud
+### Full Stack Developer | MERN Stack | AI Applications | Java & Spring Boot | Cloud
 
-Building practical, scalable web applications with clean interfaces and reliable backends.
+Building practical, scalable web applications and AI-powered products.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://uday-portfolio.base44.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uday-teja-248664245/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/UdayTeja21)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udayteja3104@gmail.com)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+%26+React+Developer;Java+%26+Spring+Boot+Developer;AI+Application+Builder;Always+Learning+and+Building" alt="Typing introduction" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Application+Builder;React+%7C+Node.js+%7C+Python;Always+Learning+and+Building" alt="Typing introduction" />
 
 </div>
 
@@ -20,19 +20,19 @@ Building practical, scalable web applications with clean interfaces and reliable
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science graduate and Full Stack Developer interested in building end-to-end products, AI-powered applications, and scalable web platforms.
+I'm a Computer Science graduate and Full Stack Developer passionate about building end-to-end products, AI-powered applications, and scalable web platforms.
 
 - 🎓 B.Tech in Computer Science — Aditya Engineering College
-- 💻 Full-stack development with React, Node.js, Python, and Java
-- 🤖 Interested in practical AI and LLM-powered applications
+- 💻 Full-stack development using React, Node.js, Python, and Java
+- 🤖 Interested in AI, LLMs, and intelligent application development
 - ☁️ Exploring cloud technologies, deployment, and automation
-- 🚀 Open to Software Engineer, Full Stack, Frontend, and Java Developer opportunities
+- 🚀 Open to Software Engineer, Full Stack, Frontend, and Backend opportunities
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -40,7 +40,7 @@ I'm a Computer Science graduate and Full Stack Developer interested in building 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 
-### Frontend
+### Frontend Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -60,7 +60,7 @@ I'm a Computer Science graduate and Full Stack Developer interested in building 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Cloud, AI & Tools
+### Cloud, AI & Developer Tools
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
@@ -75,50 +75,64 @@ I'm a Computer Science graduate and Full Stack Developer interested in building 
 
 ## 🚀 Featured Projects
 
-### 1. DeltaTest AI — AI-Powered Testing Platform
+### 1. IntelliHire AI — AI Recruitment Platform
 
-An AI-powered testing platform that analyzes code and generates automated test cases to improve software quality.
+An AI-powered recruitment platform featuring resume analysis, ATS-style evaluation, and AI-powered mock interviews.
+
+- Analyzes resumes and identifies relevant skills and keywords.
+- Provides AI-powered resume feedback and suggestions.
+- Supports mock interviews based on experience and skills.
+- Integrates LLM APIs for intelligent interview interactions.
+
+**Tech:** React, FastAPI, PostgreSQL, Supabase, Gemini API, OpenAI API
+
+🔗 **Live Demo:** Add deployment URL  
+💻 **GitHub:** Add repository URL
+
+---
+
+### 2. DeltaTest AI — AI-Powered Testing Platform
+
+An AI-powered testing platform designed to automate test generation and verification for software projects.
 
 - Generates Pytest test cases for Python code.
 - Executes tests in an isolated Docker environment.
 - Supports automated test verification and self-repair workflows.
 - Provides test reports, run history, and regression comparisons.
-- **Tech:** Python, Pytest, Docker, AI, GitHub Integration
+
+**Tech:** Python, Pytest, Docker, AI, GitHub Integration
 
 🔗 **[Live Demo](https://deltatest-ai.onrender.com/)**
 
 ---
 
-### 2. IntelliHire AI — AI Recruitment Platform
+### 3. AI Job Board — AI-Powered Job Platform
 
-An AI-powered recruitment platform featuring ATS-style resume analysis, job-description matching, and AI mock interviews.
+An AI-focused job board application designed to bring job opportunities and job seekers together.
 
-- Analyzes resumes and identifies relevant skills and keywords.
-- Provides AI-powered resume feedback.
-- Supports mock interviews based on experience and skills.
-- Integrates LLM APIs for intelligent interview interactions.
-- **Tech:** React, FastAPI, PostgreSQL, Supabase, Gemini API, OpenAI API
+**Tech:** Add confirmed project technologies.
 
-🔗 Live Demo: Add deployment URL  
-💻 Source Code: Add repository URL
+🔗 **[Live Demo](https://ai-job-board-one-inky.vercel.app/)**  
+💻 **GitHub:** Add repository URL
 
 ---
 
-### 3. Carbon Time Machine — Carbon Intelligence Platform
+### 4. Civix — Civic Engagement Platform
 
-An AI-powered carbon intelligence concept designed to track emissions, visualize environmental impact, and generate sustainability recommendations.
+A civic engagement platform for petitions and polls, built to encourage community participation.
 
-- Focuses on carbon tracking and environmental insights.
-- Designed to help users understand their environmental impact.
+- Developed an interactive civic engagement platform.
+- Implemented authentication and API integration.
+- Focused on improving community participation and user experience.
 
-**Tech:** Add confirmed project stack.
+**Tech:** React, Vite, TypeScript, Express.js, MongoDB, JWT
 
-🔗 Live Demo: Add deployment URL  
-💻 Source Code: Add repository URL
+🔗 **Live Demo:** Add deployment URL  
+💻 **GitHub:** Add repository URL
 
 ---
 
-### 4. MediFlow — Healthcare Workflow Management
+### 5. MediFlow — Healthcare Workflow Management
 
 A healthcare workflow management application with role-based access control and backend APIs.
 
@@ -128,69 +142,65 @@ A healthcare workflow management application with role-based access control and 
 
 **Tech:** React, Spring Boot, MySQL, Docker
 
-🔗 Live Demo: Add deployment URL  
-💻 Source Code: Add repository URL
+🔗 **Live Demo:** Add deployment URL  
+💻 **GitHub:** Add repository URL
 
 ---
 
-### 5. Civix — Civic Engagement Platform
+### 6. Carbon Time Machine — Carbon Intelligence Platform
 
-A civic platform for petitions and polls, built to support community participation and engagement.
+A carbon intelligence project focused on environmental impact tracking and sustainability insights.
 
-- Developed an interactive civic engagement platform.
-- Implemented authentication and API integration.
-- Focused on improving community participation.
+**Tech:** Add confirmed project technologies.
 
-**Tech:** React, Vite, TypeScript, Express.js, MongoDB, JWT
-
-🔗 Live Demo: Add deployment URL  
-💻 Source Code: Add repository URL
+🔗 **Live Demo:** Add deployment URL  
+💻 **GitHub:** Add repository URL
 
 ---
 
-### 6. GoGrocery — Grocery Shopping Application
+### 7. GoGrocery — Grocery Shopping Application
 
-A grocery application featuring live order tracking and push notifications.
+A grocery shopping application featuring order tracking and push notifications.
 
 - Supports grocery shopping workflows.
 - Includes live order tracking and notification features.
 
-**Tech:** Add confirmed project stack.
+**Tech:** Add confirmed project technologies.
 
-🔗 Live Demo: Add deployment URL  
-💻 Source Code: Add repository URL
+🔗 **Live Demo:** Add deployment URL  
+💻 **GitHub:** Add repository URL
 
 ---
 
-### 7. Farmers Touch — AI-Powered Agritech Project
+### 8. Farmers Touch — Agritech Project
 
-An agritech project focused on supporting farmers through technology.
+An agritech project developed as part of Smart India Hackathon 2024.
 
-- Developed as part of Smart India Hackathon 2024.
+- Focused on using technology to support farmers.
 - Shortlisted among the participating teams.
 
-**Tech:** AI / Agritech — add confirmed implementation stack.
+**Tech:** Add confirmed project technologies.
 
-💻 Source Code: Add repository URL
+💻 **GitHub:** Add repository URL
 
 ---
 
-### 8. Enterprise Project & Access Management System
+### 9. Enterprise Project & Access Management System
 
 An enterprise application combining project planning, task tracking, attendance workflows, and role-based access management.
 
-- Worked on reusable frontend components.
-- Contributed to role-based access management UI.
-- Worked on attendance and project management workflows.
-- Contributed to frontend development and testing.
+- Contributed to reusable frontend components.
+- Worked on role-based access management UI.
+- Contributed to attendance and project management workflows.
+- Worked with frontend testing and development tools.
 
 **Tech:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Playwright, Docker
 
-💻 Source Code: Add repository URL if publicly available.
+💻 **GitHub:** Add repository URL if publicly available.
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -208,7 +218,7 @@ An enterprise application combining project planning, task tracking, attendance 
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/Udayteja314?theme=dark&font=Baloo&ext=contest" alt="Uday Teja's LeetCode stats" />
+<img src="https://leetcard.jacoblin.cool/Udayteja314?theme=dark&font=Baloo&ext=contest" alt="LeetCode statistics" />
 
 </div>
 
@@ -217,7 +227,7 @@ An enterprise application combining project planning, task tracking, attendance 
 ## 🏆 Achievements
 
 - 🥇 Top 200 teams — Smart India Hackathon 2024
-- 💡 Solved 210+ data structures and algorithms problems
+- 💡 Solved 100+ LeetCode and GeeksforGeeks problems
 - ⭐ HackerRank: 5★ Python, 5★ C++, 4★ Java
 - 🚀 Built multiple full-stack and AI-focused applications
 
@@ -225,14 +235,11 @@ An enterprise application combining project planning, task tracking, attendance 
 
 ## 📜 Certifications
 
-- Oracle Cloud AI Foundations Associate — Oracle University
-- React Basics — Meta / Coursera
-- Developing Back-End Apps with Node.js and Express — IBM / Coursera
-- Developing Front-End Apps with React — IBM / Coursera
-- Introduction to Large Language Models — Google Cloud / Coursera
-- Microsoft Azure SQL — Microsoft / Coursera
-- NPTEL Cloud Computing — IIT / NPTEL
-- Google Cloud Digital Transformation — Google Cloud
+- Google Cloud Digital Transformation
+- IBM Python for Data Science
+- Linux Foundation Node.js
+- Meta React
+- Other technical learning certifications
 
 ---
 
