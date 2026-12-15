@@ -1,273 +1,202 @@
+<!-- Native Custom Animated SVG Hero Banner -->
+<div align="center">
+  <img width="100%" src="./header.svg" alt="Uday Teja Animated Header" />
+</div>
 
 <div align="center">
 
-# Hey, I'm Uday Teja 👋
+<!-- Dynamic Typing Hero Intro -->
+<a href="https://uday-portfolio.base44.app/">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=740&lines=Building+AI-Powered+Products+%26+Scalable+Web+Platforms;MERN+Stack+%7C+Java+%26+Spring+Boot+%7C+FastAPI+%7C+Cloud;Top+200+%40+Smart+India+Hackathon+2024;Open+to+Software+Engineer+%26+Full+Stack+Roles" alt="Typing Hero SVG" />
+</a>
 
-### Full Stack Developer | MERN Stack | AI Applications | Java & Spring Boot | Cloud
+<br/>
 
-Building practical, scalable web applications and AI-powered products.
+<!-- Primary Action Pills -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-uday--portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://uday-portfolio.base44.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uday-teja-248664245/)
+[![Email](https://img.shields.io/badge/Email-udayteja3104-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udayteja3104@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-UdayTeja21-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UdayTeja21)
+![Profile Views](https://komarev.com/ghpvc/?username=UdayTeja21&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://uday-portfolio.base44.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uday-teja-248664245/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/UdayTeja21)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:udayteja3104@gmail.com)
+<br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Application+Builder;React+%7C+Node.js+%7C+Python;Always+Learning+and+Building" alt="Typing introduction" />
+<!-- Animated Terminal Command Ticker -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=14&duration=2400&pause=700&color=A855F7&center=true&vCenter=true&width=640&lines=%3E+npx+create-next-app+intellihire-ai+%E2%80%94%20shipping+AI+products;%3E+docker+compose+up+--build+%E2%80%94+isolated+test+sandboxes;%3E+git+commit+-m+%22feat%3A+scale+architecture+%26+clean+APIs%22" alt="Animated Terminal Ticker" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ Developer Snapshot
 
-I'm a Computer Science graduate and Full Stack Developer passionate about building end-to-end products, AI-powered applications, and scalable web platforms.
+<table>
+  <tr>
+    <td width="52%" valign="top">
 
-- 🎓 B.Tech in Computer Science — Aditya Engineering College
-- 💻 Full-stack development using React, Node.js, Python, and Java
-- 🤖 Interested in AI, LLMs, and intelligent application development
-- ☁️ Exploring cloud technologies, deployment, and automation
-- 🚀 Open to Software Engineer, Full Stack, Frontend, and Backend opportunities
+```yaml
+name: "Venkata Uday Teja"
+education: "B.Tech in Computer Science — Aditya Engineering College"
+role: "Full Stack Developer & AI Application Builder"
+core_stack:
+  - "React / Next.js / TypeScript / Tailwind"
+  - "Node.js / Express / Spring Boot / FastAPI"
+  - "PostgreSQL / MongoDB / MySQL / Docker"
+  - "OpenAI & Google Gemini LLM Integrations"
+achievements:
+  - "Top 200 Teams — Smart India Hackathon 2024"
+  - "200+ DSA Problems Solved (LeetCode & GFG)"
+  - "HackerRank: 5★ Python | 5★ C++ | 4★ Java"
+open_to:
+  - "Software Engineer"
+  - "Full Stack / MERN / Backend Developer"
+```
 
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-
-### Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-### Backend & Databases
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Cloud, AI & Developer Tools
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+  </td>
+  <td width="48%" align="center" valign="middle">
+    <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=UdayTeja21&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
-
-### 1. IntelliHire AI — AI Recruitment Platform
-
-An AI-powered recruitment platform featuring resume analysis, ATS-style evaluation, and AI-powered mock interviews.
-
-- Analyzes resumes and identifies relevant skills and keywords.
-- Provides AI-powered resume feedback and suggestions.
-- Supports mock interviews based on experience and skills.
-- Integrates LLM APIs for intelligent interview interactions.
-
-**Tech:** React, FastAPI, PostgreSQL, Supabase, Gemini API, OpenAI API
-
-🔗 Live Demo: Add deployment URL  
-💻 GitHub: Add repository URL
-
----
-
-### 2. DeltaTest AI — AI-Powered Testing Platform
-
-An AI-powered testing platform designed to automate test generation and verification for software projects.
-
-- Generates Pytest test cases for Python code.
-- Executes tests in an isolated Docker environment.
-- Supports automated test verification and self-repair workflows.
-- Provides test reports, run history, and regression comparisons.
-
-**Tech:** Python, Pytest, Docker, AI, GitHub Integration
-
-🔗 [Live Demo](https://deltatest-ai.onrender.com/)
-
----
-
-### 3. AI Job Board — AI-Powered Job Platform
-
-An AI-focused job board application designed to bring job opportunities and job seekers together.
-
-**Tech:** Add confirmed project technologies.
-
-🔗 [Live Demo](https://ai-job-board-one-inky.vercel.app/)  
-💻 GitHub: Add repository URL
-
----
-
-### 4. Civix — Civic Engagement Platform
-
-A civic engagement platform for petitions and polls, built to encourage community participation.
-
-- Developed an interactive civic engagement platform.
-- Implemented authentication and API integration.
-- Focused on improving community participation and user experience.
-
-**Tech:** React, Vite, TypeScript, Express.js, MongoDB, JWT
-
-🔗 Live Demo: Add deployment URL  
-💻 GitHub: Add repository URL
-
----
-
-### 5. MediFlow — Healthcare Workflow Management
-
-A healthcare workflow management application with role-based access control and backend APIs.
-
-- Implemented role-based access management.
-- Developed backend REST APIs.
-- Used Docker for containerization.
-
-**Tech:** React, Spring Boot, MySQL, Docker
-
-🔗 Live Demo: Add deployment URL  
-💻 GitHub: Add repository URL
-
----
-
-### 6. Carbon Time Machine — Carbon Intelligence Platform
-
-A carbon intelligence project focused on environmental impact tracking and sustainability insights.
-
-**Tech:** Add confirmed project technologies.
-
-🔗 Live Demo: Add deployment URL  
-💻 GitHub: Add repository URL
-
----
-
-### 7. GoGrocery — Grocery Shopping Application
-
-A grocery shopping application featuring order tracking and push notifications.
-
-- Supports grocery shopping workflows.
-- Includes live order tracking and notification features.
-
-**Tech:** Add confirmed project technologies.
-
-🔗 Live Demo: Add deployment URL  
-💻 GitHub: Add repository URL
-
----
-
-### 8. Farmers Touch — Agritech Project
-
-An agritech project developed as part of Smart India Hackathon 2024.
-
-- Focused on using technology to support farmers.
-- Shortlisted among the participating teams.
-
-**Tech:** Add confirmed project technologies.
-
-💻 GitHub: Add repository URL
-
----
-
-### 9. Enterprise Project & Access Management System
-
-An enterprise application combining project planning, task tracking, attendance workflows, and role-based access management.
-
-- Contributed to reusable frontend components.
-- Worked on role-based access management UI.
-- Contributed to attendance and project management workflows.
-- Worked with frontend testing and development tools.
-
-**Tech:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Playwright, Docker
-
-💻 GitHub: Add repository URL if publicly available.
-
----
-
-## 📊 GitHub Statistics
+## 🛠️ Tech Stack Matrix
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=UdayTeja21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=UdayTeja21&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=UdayTeja21&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" />
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,js,ts,py,c,cpp" alt="Languages" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,tailwind,bootstrap" alt="Frontend" /> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mongodb,postgres,mysql" alt="Backend and Databases" /> |
+| **Cloud, AI & DevOps** | <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,githubactions,postman" alt="Cloud and DevOps" /> |
 
 </div>
 
----
-## 🧩 Coding Profiles & Problem Solving
-
+<details>
+<summary><b>🤖 AI & LLM Ecosystem + Detailed Stack</b></summary>
+<br/>
 <div align="center">
 
-### 200+ Problems Solved
-
-<img src="https://quickchart.io/chart?width=500&height=320&backgroundColor=%230D1117&version=2&c={type:'doughnut',data:{labels:['LeetCode','GeeksforGeeks'],datasets:[{data:[100,100],backgroundColor:['%23FFA116','%232F8D46'],borderColor:'%230D1117',borderWidth:5}]},options:{cutoutPercentage:72,legend:{position:'bottom',labels:{fontColor:'white',fontSize:15,padding:22}},title:{display:true,text:'Problem Solving Journey',fontColor:'white',fontSize:19},tooltips:{enabled:true}}}" width="500" alt="Coding profile doughnut chart showing 200+ problems solved" />
-
-**Consistent Practice · Problem Solving · Continuous Learning**
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
-
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Visit_Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](YOUR_GFG_URL)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 </div>
----
-
-## 🏆 Achievements
-
-- 🥇 Top 200 teams — Smart India Hackathon 2024
-- 💡 Solved 200+ coding problems across LeetCode and GeeksforGeeks
-- ⭐ HackerRank: 5★ Python, 5★ C++, 4★ Java
-- 🚀 Built multiple full-stack and AI-powered applications
+</details>
 
 ---
 
-## 📜 Certifications
+## 🚀 Flagship Projects
 
-- Google Cloud Digital Transformation
-- IBM Python for Data Science
-- Linux Foundation Node.js
-- Meta React
-- Other technical learning certifications
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 IntelliHire AI</h3>
+      <p>AI-powered recruitment platform featuring ATS-style resume analysis, skill extraction, and LLM-driven mock interviews.</p>
+      <p><b>Stack:</b> React • FastAPI • PostgreSQL • Supabase • Gemini • OpenAI</p>
+      <p>
+        <a href="https://intellihire-ai-eight.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/UdayTeja21/IntelliHire-AI"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 DeltaTest AI</h3>
+      <p>Automated AI testing platform that generates Pytest suites, runs them in isolated Docker sandboxes, and performs self-repair with regression history.</p>
+      <p><b>Stack:</b> Python • Pytest • Docker • AI • GitHub Integration</p>
+      <p>
+        <a href="https://deltatest-ai.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/UdayTeja21/DeltaTest-AI"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 AI Job Board</h3>
+      <p>AI-focused job discovery platform connecting tech talent with intelligent role matching and streamlined applications.</p>
+      <p><b>Stack:</b> JavaScript • React • Vercel</p>
+      <p>
+        <a href="https://ai-job-board-one-inky.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/UdayTeja21/AI-Job-Board"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ Civix — Civic Engagement</h3>
+      <p>Interactive civic engagement platform for community petitions, polls, and authenticated citizen participation.</p>
+      <p><b>Stack:</b> React • Vite • TypeScript • Express • MongoDB • JWT</p>
+      <p>
+        <a href="https://github.com/UdayTeja21/Internship_Infosys_2025_Civix_Team_01"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 MediFlow</h3>
+      <p>Healthcare workflow management system with role-based access control, RESTful backend APIs, and Dockerized deployment.</p>
+      <p><b>Stack:</b> React • Spring Boot • MySQL • Docker</p>
+      <p>
+        <a href="https://github.com/UdayTeja21/MediFlow-Healthcare-Workflow-Management-System"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 Carbon Time Machine</h3>
+      <p>Carbon intelligence platform built for environmental impact tracking, emissions visualization, and sustainability insights.</p>
+      <p><b>Stack:</b> JavaScript • React • Vercel</p>
+      <p>
+        <a href="https://carbon-time-machine-iota.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/UdayTeja21/Carbon-Time-Machine"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📦 More Projects (GoGrocery • Farmers Touch • Enterprise Access System)</b></summary>
+<br/>
+
+- **🛒 [GoGrocery](https://github.com/UdayTeja21/GoGrocery)** — Grocery shopping application with live order tracking and push notifications.
+- **🌾 [Farmers Touch](https://github.com/UdayTeja21/Farmers-Touch)** — Agritech solution shortlisted among Top 200 teams at **Smart India Hackathon 2024**.
+- **🏢 Enterprise Project & Access Management System** — Project planning, task tracking, attendance workflows, and RBAC UI (`React`, `TypeScript`, `FastAPI`, `SQLAlchemy`, `PostgreSQL`, `Playwright`, `Docker`).
+
+</details>
 
 ---
 
-## 🎯 Currently Open To
+## 🏆 Problem Solving, Achievements & Certifications
 
-- Software Engineer
-- Full Stack Developer
-- MERN Stack Developer
-- React Developer
-- Java Developer
-- Python / Backend Developer
+<table>
+  <tr>
+    <td width="48%" align="center" valign="middle">
+      <img src="https://quickchart.io/chart?width=460&height=280&backgroundColor=%230D1117&version=2&c={type:'doughnut',data:{labels:['LeetCode','GeeksforGeeks'],datasets:[{data:[100,100],backgroundColor:['%23FFA116','%232F8D46'],borderColor:'%230D1117',borderWidth:5}]},options:{cutoutPercentage:72,legend:{position:'bottom',labels:{fontColor:'white',fontSize:14,padding:20}},title:{display:true,text:'200%2B%20Problems%20Solved',fontColor:'%2338BDF8',fontSize:18},tooltips:{enabled:true}}}" alt="200+ Problems Solved" />
+    </td>
+    <td width="52%" valign="top">
+
+### 🥇 Highlights
+- **Smart India Hackathon 2024** — Shortlisted in **Top 200 Teams**
+- **200+ Coding Problems** solved across LeetCode & GeeksforGeeks
+- **HackerRank:** `5★ Python` • `5★ C++` • `4★ Java`
+
+### 📜 Certifications
+- **Google Cloud** — Digital Transformation
+- **IBM** — Python for Data Science
+- **Linux Foundation** — Node.js
+- **Meta** — React
+
+  </td>
+  </tr>
+</table>
 
 ---
 
+<!-- Animated Footer -->
 <div align="center">
-
-### Let's build something useful!
-
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://uday-portfolio.base44.app/)
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uday-teja-248664245/)
-
-⭐ Thanks for visiting my profile!
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Let's+build+something+extraordinary+together!;Always+open+to+impactful+engineering+roles." alt="Footer Typing Animation" />
+  <br/>
+  <a href="https://uday-portfolio.base44.app/"><img src="https://img.shields.io/badge/Explore_Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/uday-teja-248664245/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <br/><br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=115&section=footer&animation=twinkling" alt="Footer Wave" />
 </div>
