@@ -211,14 +211,15 @@ An enterprise application combining project planning, task tracking, attendance 
 <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=UdayTeja21&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" />
 
 </div>
+----
 
----
-
-## 🧩 LeetCode
+## 🧩 Coding Profiles
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/Udayteja314?theme=dark&font=Baloo&ext=contest" alt="LeetCode statistics" />
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/)
 
 </div>
 
