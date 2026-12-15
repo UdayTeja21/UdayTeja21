@@ -86,8 +86,8 @@ An AI-powered recruitment platform featuring resume analysis, ATS-style evaluati
 
 **Tech:** React, FastAPI, PostgreSQL, Supabase, Gemini API, OpenAI API
 
-🔗 **Live Demo:** Add deployment URL  
-💻 **GitHub:** Add repository URL
+🔗 Live Demo: Add deployment URL  
+💻 GitHub: Add repository URL
 
 ---
 
@@ -102,7 +102,7 @@ An AI-powered testing platform designed to automate test generation and verifica
 
 **Tech:** Python, Pytest, Docker, AI, GitHub Integration
 
-🔗 **[Live Demo](https://deltatest-ai.onrender.com/)**
+🔗 [Live Demo](https://deltatest-ai.onrender.com/)
 
 ---
 
@@ -112,8 +112,8 @@ An AI-focused job board application designed to bring job opportunities and job 
 
 **Tech:** Add confirmed project technologies.
 
-🔗 **[Live Demo](https://ai-job-board-one-inky.vercel.app/)**  
-💻 **GitHub:** Add repository URL
+🔗 [Live Demo](https://ai-job-board-one-inky.vercel.app/)  
+💻 GitHub: Add repository URL
 
 ---
 
@@ -127,8 +127,8 @@ A civic engagement platform for petitions and polls, built to encourage communit
 
 **Tech:** React, Vite, TypeScript, Express.js, MongoDB, JWT
 
-🔗 **Live Demo:** Add deployment URL  
-💻 **GitHub:** Add repository URL
+🔗 Live Demo: Add deployment URL  
+💻 GitHub: Add repository URL
 
 ---
 
@@ -142,8 +142,8 @@ A healthcare workflow management application with role-based access control and 
 
 **Tech:** React, Spring Boot, MySQL, Docker
 
-🔗 **Live Demo:** Add deployment URL  
-💻 **GitHub:** Add repository URL
+🔗 Live Demo: Add deployment URL  
+💻 GitHub: Add repository URL
 
 ---
 
@@ -153,8 +153,8 @@ A carbon intelligence project focused on environmental impact tracking and susta
 
 **Tech:** Add confirmed project technologies.
 
-🔗 **Live Demo:** Add deployment URL  
-💻 **GitHub:** Add repository URL
+🔗 Live Demo: Add deployment URL  
+💻 GitHub: Add repository URL
 
 ---
 
@@ -167,8 +167,8 @@ A grocery shopping application featuring order tracking and push notifications.
 
 **Tech:** Add confirmed project technologies.
 
-🔗 **Live Demo:** Add deployment URL  
-💻 **GitHub:** Add repository URL
+🔗 Live Demo: Add deployment URL  
+💻 GitHub: Add repository URL
 
 ---
 
@@ -181,7 +181,7 @@ An agritech project developed as part of Smart India Hackathon 2024.
 
 **Tech:** Add confirmed project technologies.
 
-💻 **GitHub:** Add repository URL
+💻 GitHub: Add repository URL
 
 ---
 
@@ -196,7 +196,7 @@ An enterprise application combining project planning, task tracking, attendance 
 
 **Tech:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Playwright, Docker
 
-💻 **GitHub:** Add repository URL if publicly available.
+💻 GitHub: Add repository URL if publicly available.
 
 ---
 
@@ -211,16 +211,22 @@ An enterprise application combining project planning, task tracking, attendance 
 <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=UdayTeja21&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" />
 
 </div>
-----
 
-## 🧩 Coding Profile
+---
+
+## 🧩 Coding Profiles & Problem Solving
 
 <div align="center">
 
-![LeetCode](https://img.shields.io/badge/LeetCode-200%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Problem_Solving-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
+### 200+ Problems Solved
 
-**200+ Problems Solved Across LeetCode & GeeksforGeeks**
+<img src="https://quickchart.io/chart?width=450&height=280&backgroundColor=transparent&c={type:'doughnut',data:{labels:['200%2B%20Problems%20Solved'],datasets:[{data:[100],backgroundColor:['%2336BCF7'],borderWidth:0}]},options:{cutoutPercentage:68,legend:{display:true,position:'bottom',labels:{fontColor:'white'}},title:{display:true,text:'200%2B%20Coding%20Problems',fontColor:'white'}}}" width="420" alt="200+ coding problems solved chart" />
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/)
+
+**200+ coding problems solved across LeetCode and GeeksforGeeks.**
 
 </div>
 
@@ -229,9 +235,9 @@ An enterprise application combining project planning, task tracking, attendance 
 ## 🏆 Achievements
 
 - 🥇 Top 200 teams — Smart India Hackathon 2024
-- 💡 Solved 100+ LeetCode and GeeksforGeeks problems
+- 💡 Solved 200+ coding problems across LeetCode and GeeksforGeeks
 - ⭐ HackerRank: 5★ Python, 5★ C++, 4★ Java
-- 🚀 Built multiple full-stack and AI-focused applications
+- 🚀 Built multiple full-stack and AI-powered applications
 
 ---
 
